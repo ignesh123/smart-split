@@ -12,11 +12,11 @@ Labelled demo screens based on the actual UI/design (fictional data):
 
 | Dashboard | Split Bill | Trip Mode |
 |---|---|---|
-| ![Dashboard](docs/screenshots/dashboard.svg) | ![Split Bill](docs/screenshots/split-bill.svg) | ![Trip Mode](docs/screenshots/trip-mode.svg) |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Split Bill](docs/screenshots/split-bill.png) | ![Trip Mode](docs/screenshots/trip-mode.png) |
 
 | Analytics | Receipt Scan | Settle · UPI |
 |---|---|---|
-| ![Analytics](docs/screenshots/analytics.svg) | ![Receipt Scan](docs/screenshots/receipt-scan.svg) | ![Settle UPI](docs/screenshots/settle-upi.svg) |
+| ![Analytics](docs/screenshots/analytics.png) | ![Receipt Scan](docs/screenshots/receipt-scan.png) | ![Settle UPI](docs/screenshots/settle-upi.png) |
 
 ## Try it
 
